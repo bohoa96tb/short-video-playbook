@@ -1,13 +1,13 @@
 # Kho Ý Tưởng Nội Dung (`ideas.md`)
 
-> Trạng thái hợp lệ: `BACKLOG` | `SCRIPTED` | `POSTED` | `WIN` | `DROP`
+> Trạng thái hợp lệ: `BACKLOG` | `SCRIPTED` | `SCHEDULED` | `POSTED` | `MEASURED` | `WIN` | `DROP`
 
-| Episode ID | Series Name | Ý tưởng / Hook dự kiến | Format (`cach1_ai` / `cach2_mp4` / `hybrid_1_2`) | Hook Type | Trạng thái | Ghi chú |
-| --- | --- | --- | --- | --- | --- | --- |
-| `ep01` | `Test 7 Ngày` | Ngày 1 — POV tình huống đồng cảm (10–15s): "POV: Bạn vừa..." | `cach1_ai` | `pov` | `BACKLOG` | Đo giữ chân 3s đầu & bình luận |
-| `ep02` | `Test 7 Ngày` | Ngày 2 — Không lộ mặt Quy trình / Trước–Sau (15–25s): Mở đầu bằng thành quả | `hybrid_1_2` | `before_after` | `BACKLOG` | Cắt cảnh mỗi 2s, đo completion & rewatch |
-| `ep03` | `Test 7 Ngày` | Ngày 3 — Hài kịch đảo ngược kỳ vọng (15–20s): 3 nhịp Dẫn–Đẩy–Bẻ lái | `cach1_ai` | `comedy_skit` | `BACKLOG` | Đo Share & reach tự nhiên |
-| `ep04` | `Test 7 Ngày` | Ngày 4 — Không lộ mặt Danh sách 3 mẹo (20–30s): "3 lỗi sai / 3 mẹo..." | `cach2_mp4` | `list_3_tips` | `BACKLOG` | Tối ưu Save & Follow |
-| `ep05` | `Test 7 Ngày` | Ngày 5 — POV phản ứng siêu ngắn (8–12s): Dưới 40 ký tự chữ, thiết kế loop | `cach1_ai` | `pov` | `BACKLOG` | Test bùng nổ view |
-| `ep06` | `Test 7 Ngày` | Ngày 6 — Hài kịch kết hợp thử thách (20–30s): Giới hạn 30s / 1 công cụ | `hybrid_1_2` | `challenge` | `BACKLOG` | Đo giữ chân cuối video |
-| `ep07` | `Test 7 Ngày` | Ngày 7 — A/B Test Format thắng cuộc (chỉ thay 3s Hook đầu) | `hybrid_1_2` | `ab_hook_b` | `BACKLOG` | So sánh trực tiếp với tập thắng Ngày 1–6 |
+| Episode ID | Series Name | Title | Format Type | Hook Type | Hook A | Hook B | Status | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `ep01` | `Mẹo Bếp 30s` | Đánh bay đáy chảo inox cháy đen | `hybrid_1_2` | `before_after` | Đừng vội vứt chảo inox cháy đen, làm đúng 1 bước này sáng bóng như mới! | Nhìn đáy chảo đen kịt này biến mất sau 30 giây không cần chà rát tay! | `BACKLOG` | Threads: Chảo inox bị cháy đen đáy mọi người hay cọ bằng gì cho đỡ đau tay nhất? Chia sẻ mẹo bếp nhà bạn nhé! |
+| `ep02` | `Mẹo Bếp 30s` | 3 mẹo giữ rau củ tươi gấp 3 lần | `cach2_mp4` | `list_3_tips` | 3 mẹo giữ rau củ trong tủ lạnh tươi giòn suốt cả tuần không úng lá! | Rau mua về 2 ngày đã héo? Xem ngay 3 mẹo bảo quản tươi gấp 3 lần! | `BACKLOG` | Threads: Loại rau nào trong tủ lạnh nhà bạn hay bị úng nhanh nhất? Bạn có mẹo nào giữ rau xanh lâu cả tuần không? |
+| `ep03` | `Mẹo Bếp 30s` | POV: Mở tủ lạnh ra toàn mùi thức ăn | `hybrid_1_2` | `pov` | POV: Bạn vừa mở tủ lạnh ra và mùi thức ăn cũ ập thẳng vào mặt… | POV: Khử sạch mùi tủ lạnh chỉ bằng 1 thứ có sẵn ngay trên bàn bếp! | `BACKLOG` | Threads: Tủ lạnh có mùi đồ ăn lẫn nhau thì bạn hay đặt vỏ cam, bã cà phê hay baking soda để khử mùi hiệu quả hơn? |
+| `ep04` | `Mẹo Bếp 30s` | Vết ố vàng cốc trà cà phê biến mất sau 10 giây | `cach1_ai` | `before_after` | Cốc trà cà phê ố vàng lâu năm lau nhẹ 10 giây trắng tinh như mới mua! | Không cần chất tẩy mạnh, vết ố cà phê cứng đầu bay sạch chỉ sau 10 giây! | `BACKLOG` | Threads: Cốc sứ uống trà cà phê bị ố vàng bên trong mọi người hay dùng muối, kem đánh răng hay baking soda để đánh bóng? |
+| `ep05` | `Mẹo Bếp 30s` | 3 đồ dùng nhà bếp càng rửa bằng nước nóng càng hỏng | `cach2_mp4` | `list_3_tips` | 3 món đồ bếp ai cũng hay rửa nước nóng nhưng làm vậy cực nhanh hỏng! | Dừng ngay việc tráng nước nóng 3 đồ dùng nhà bếp này nếu không muốn tốn tiền thay mới! | `BACKLOG` | Threads: Có món đồ bếp nào bạn từng vô tình làm hỏng chỉ vì thói quen rửa bằng nước quá nóng không? |
+| `ep06` | `Mẹo Bếp 30s` | Thử làm sạch vỉ nướng dầu mỡ trong 30 giây | `hybrid_1_2` | `challenge` | Thử thách 30 giây đánh bay mảng dầu mỡ cháy khét trên vỉ nướng — có kịp không? | Chỉ 30 giây và 1 nguyên liệu bếp, vỉ nướng đầy dầu mỡ có sạch bóng được không? | `BACKLOG` | Threads: Sau mỗi bữa BBQ, khâu rửa vỉ nướng dính dầu mỡ có phải thứ bạn ngại nhất không? Mọi người hay ngâm trước bằng gì? |
+| `ep07` | `Mẹo Bếp 30s` | A/B Test tập thắng cuộc Ngày 1–6 | `hybrid_1_2` | `ab_hook_b` | Giữ nguyên thân bài thắng Ngày 1–6 với Hook A gốc để làm mốc đối chiếu | Đổi 3 giây Hook B mở đầu mạnh hơn (kết quả trước / số liệu gây tò mò) để đo Hold 3s | `BACKLOG` | Threads: Cùng một mẹo bếp 30s, bạn thích xem kết quả sạch bóng ngay giây đầu tiên hay xem từ bước bẩn rồi biến hình hơn? |
